@@ -2,6 +2,15 @@ import type { Experience, Project } from "./types";
 
 const unsortedProjects: Project[] = [
 	{
+		id: "phake-motion-sfx",
+		name: "Phake Motion SFX",
+		description: "Sound effects for video. Listen, download, use them freely.",
+		logo: "/projects/Phake-Motion-SFX.svg",
+		links: [{ url: "https://sfx.phake.app/", type: "web" }],
+		firstCommit: "2026-12-27T10:03:18Z",
+		lastCommit: "2026-12-27T10:03:18Z",
+	},
+	{
 		id: "comenu",
 		name: "comenu",
 		description:
