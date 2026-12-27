@@ -2,6 +2,17 @@ import type { Experience, Project } from "./types";
 
 const unsortedProjects: Project[] = [
 	{
+		id: "comenu",
+		name: "comenu",
+		description:
+			"A quiet macOS menu bar app that flips system toggles for you, with the real state always on show.",
+		tags: ["macOS"],
+		logo: "/projects/Comenu.png",
+		links: [{ url: "https://github.com/fuongz/comenu", type: "github" }],
+		firstCommit: "2026-12-24T06:37:19Z",
+		lastCommit: "2026-12-24T06:42:02Z",
+	},
+	{
 		id: "enaloud",
 		name: "enAloud",
 		description:
