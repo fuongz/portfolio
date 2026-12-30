@@ -2,6 +2,19 @@ import type { Experience, Project } from "./types";
 
 const unsortedProjects: Project[] = [
 	{
+		id: "phake-ui",
+		name: "Phake UI",
+		description:
+			"Components that feel good to press. Made for shadcn, and yours to keep.",
+		logo: "/projects/Phake-UI.svg",
+		links: [
+			{ url: "https://ui.phake.app/", type: "web" },
+			{ url: "https://github.com/fuongz/ui", type: "github" },
+		],
+		firstCommit: "2026-12-30T06:33:53Z",
+		lastCommit: "2026-12-30T06:52:42Z",
+	},
+	{
 		id: "phake-motion-sfx",
 		name: "Phake Motion SFX",
 		description: "Sound effects for video. Listen, download, use them freely.",
@@ -10,8 +23,8 @@ const unsortedProjects: Project[] = [
 			{ url: "https://sfx.phake.app/", type: "web" },
 			{ url: "https://github.com/phake-motion/sfx", type: "github" },
 		],
-		firstCommit: "2026-12-27T10:03:18Z",
-		lastCommit: "2026-12-27T10:03:18Z",
+		firstCommit: "2026-12-27T16:30:53Z",
+		lastCommit: "2026-12-30T05:43:12Z",
 	},
 	{
 		id: "comenu",
