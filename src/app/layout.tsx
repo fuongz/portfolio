@@ -103,6 +103,18 @@ export default function RootLayout({
 						}),
 					}}
 				/>
+				<script
+					// biome-ignore lint/security/noDangerouslySetInnerHtml: in-house analytics queue stub
+					dangerouslySetInnerHTML={{
+						__html:
+							"window.traks=window.traks||function(){(window.traks.q=window.traks.q||[]).push(arguments)}",
+					}}
+				/>
+				<script
+					defer
+					data-site="pb_live_iontw7fsbza0ovnzpys60rz2"
+					src="https://analytics-collect.phake.app/t.js"
+				/>
 				{gtmId && (
 					<Script id="gtm" strategy="afterInteractive">
 						{`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
